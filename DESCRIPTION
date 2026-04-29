@@ -1,0 +1,16 @@
+Package: salesTSpackage
+Type: Package
+Title: Sales Time Series Analysis Package
+Version: 0.1.0
+Description: Package for cleaning, analyzing and forecasting sales time series data.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
+Imports:
+    dplyr,
+    readr,
+    tidyr,
+    magrittr,
+    ggplot2
+Authors@R: c(person("Oliwia", "Budner", email = "oliwia.budner@o2.pl", role = c("aut", "cre")), person("Emilia", "Przybysz", role = "aut"), person("Natasza", "Cypryańska", role = "aut"))
