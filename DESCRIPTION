@@ -14,3 +14,5 @@ Imports:
     magrittr,
     ggplot2
 Authors@R: c(person("Oliwia", "Budner", email = "oliwia.budner@o2.pl", role = c("aut", "cre")), person("Emilia", "Przybysz", role = "aut"), person("Natasza", "Cypryańska", role = "aut"))
+URL: https://github.com/natasza1718/salesTSpackage
+BugReports: https://github.com/natasza1718/salesTSpackage/issues
