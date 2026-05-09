@@ -11,3 +11,4 @@ clean <- clean_sales_ts(data)
 
 metrics <- compute_sales_metrics(clean)
 print(metrics)
+
