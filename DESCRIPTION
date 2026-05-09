@@ -13,6 +13,7 @@ Imports:
     tidyr,
     magrittr,
     ggplot2,
+    rmarkdown,
     forecast,
     gh,
     usethis
